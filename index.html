@@ -723,6 +723,8 @@ footer p { font-size: 13px; color: var(--muted); }
 .dash-quick { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 14px 24px; border-radius: 8px; background: var(--accent); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 4px 16px rgba(26,95,168,0.25); animation: pulse-blue 2.6s ease-in-out infinite; }
 @media (max-width: 760px) { .dash-quick { display: flex; justify-content: center; width: 100%; } }
 .dash-quick-note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+.mod-link { margin-top: auto; display: inline-block; font-size: 14px; font-weight: 700; color: var(--accent); text-decoration: none; padding-top: 6px; }
+.mod-link:hover { text-decoration: underline; }
 </style>
 
 <!-- Google tag (gtag.js) — GA4 + Google Ads. Ambos configurados e ativos. -->
@@ -927,6 +929,7 @@ footer p { font-size: 13px; color: var(--muted); }
             <li style="display:flex;gap:8px"><span style="color:var(--accent)">✓</span>Curva ABC parametrizada por margem</li>
             <li style="display:flex;gap:8px"><span style="color:var(--accent)">✓</span>Alertas visuais de Ruptura (itens zerados e risco de falta)</li>
           </ul>
+          <a class="mod-link" href="/estoque/" onclick="try{gtag('event','ver_modulo',{modulo:'estoque'})}catch(e){}">Ver detalhes do módulo →</a>
         </div>
 
         <!-- Módulo 2 -->
@@ -945,6 +948,7 @@ footer p { font-size: 13px; color: var(--muted); }
             <li style="display:flex;gap:8px"><span style="color:var(--accent)">✓</span>Performance e positivação de carteira de clientes</li>
             <li style="display:flex;gap:8px"><span style="color:var(--accent)">✓</span>Análise de Ticket Médio por Nota Fiscal</li>
           </ul>
+          <a class="mod-link" href="/margem/" onclick="try{gtag('event','ver_modulo',{modulo:'margem'})}catch(e){}">Ver detalhes do módulo →</a>
         </div>
 
         <!-- Módulo 3 -->
@@ -964,6 +968,7 @@ footer p { font-size: 13px; color: var(--muted); }
             <li style="display:flex;gap:8px"><span style="color:var(--accent)">✓</span>Régua de cobrança com Aging de inadimplência (30, 60, 90+ dias)</li>
             <li style="display:flex;gap:8px"><span style="color:var(--accent)">✓</span>Distribuição de despesas por Natureza Financeira (SED)</li>
           </ul>
+          <a class="mod-link" href="/financeiro/" onclick="try{gtag('event','ver_modulo',{modulo:'financeiro'})}catch(e){}">Ver detalhes do módulo →</a>
         </div>
 
       </div>
