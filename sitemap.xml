@@ -1,18 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://bi-protheus.vercel.app/</loc>
-    <lastmod>2025-06-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://bi-protheus.vercel.app/index.html</loc>
-    <lastmod>2025-06-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
+  <url><loc>https://rigosolutions.com.br/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/financeiro/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/estoque/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/margem/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/campo-d-e-l-e-t-protheus-power-bi/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/case-60-por-cento-menos-perdas-estoque-protheus/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/tabelas-protheus-para-analista-de-bi/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/directquery-protheus-quando-e-ma-ideia/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/10-kpis-de-estoque-protheus/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/relatorios-padrao-protheus-nao-bastam-para-gestao/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/como-conectar-power-bi-ao-banco-do-protheus/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/artigos/quanto-custa-nao-ter-bi-no-protheus/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://rigosolutions.com.br/privacidade/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

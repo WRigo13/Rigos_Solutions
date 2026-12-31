@@ -21,7 +21,7 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Consultoria Power BI para TOTVS Protheus | Rigo Solutions">
-<meta name="twitter:description" content="Dashboards em tempo real conectados ao banco do Protheus. Diagnóstico gratuito de 30 minutos.">
+<meta name="twitter:description" content="Dashboards com dados atualizados do seu Protheus, sem travar o banco de produção. Diagnóstico gratuito de 30 minutos.">
 
 <script type="application/ld+json">
 {
@@ -112,6 +112,7 @@ nav {
 .nav-links { display: flex; align-items: center; gap: 28px; }
 .nav-link { font-size: 14px; color: var(--muted); cursor: pointer; transition: color 0.2s; background: none; border: none; font-family: var(--font-body); }
 .nav-link:hover { color: var(--accent); }
+a.nav-link { text-decoration: none; }
 
 @keyframes pulse-blue {
   0%   { box-shadow: 0 0 0 0 rgba(26,95,168,0.35); }
@@ -748,7 +749,7 @@ footer p { font-size: 13px; color: var(--muted); }
     <button class="nav-link" onclick="showPage('home'); setTimeout(function(){ document.getElementById('portfolio-anchor').scrollIntoView({behavior:'smooth'}); }, 100);">Portfólio</button>
     <button class="nav-link" onclick="showPage('home'); setTimeout(function(){ document.getElementById('modulos-anchor').scrollIntoView({behavior:'smooth'}); }, 100);">Módulos</button>
     <button class="nav-link" onclick="document.getElementById('case-anchor').scrollIntoView({behavior:'smooth'}); if(window.closeMenu) closeMenu();">Case</button>
-    <button class="nav-link" onclick="showPage('blog')">Artigos</button>
+    <a class="nav-link" href="/artigos/">Artigos</a>
   </div>
   <button type="button" class="nav-hamburger" id="navHamburger" onclick="toggleMenu()" aria-label="Abrir menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -820,7 +821,7 @@ footer p { font-size: 13px; color: var(--muted); }
   <section class="hero">
     <div class="hero-inner">
       <div class="eyebrow">Power BI + TOTVS Protheus</div>
-      <h1>Pare de decidir<br>com dados de ontem.<br><em>Seu TOTVS Protheus em tempo real.</em></h1>
+      <h1>Pare de decidir<br>com dados de ontem.<br><em>Seu TOTVS Protheus atualizado na hora que você precisa.</em></h1>
       <p class="hero-sub">Arquitetura Híbrida e Inteligente (Views Otimizadas e Carga Incremental) que entrega dados atualizados sem travar ou impactar a performance do seu banco de produção. Estoque, giro, cobertura e ruptura visíveis quando você precisa — sem exportar Excel, sem depender do TI.</p>
       <div class="hero-actions">
         <button type="button" class="btn-primary" onclick="openWppModal()">
@@ -861,7 +862,7 @@ footer p { font-size: 13px; color: var(--muted); }
       <p class="section-desc">Processo direto, sem intermediários e sem necessidade de mudar o ERP.</p>
       <div class="steps">
         <div class="step"><div class="step-num">01</div><div><h3>Diagnóstico gratuito</h3><p>Conversa de 30 minutos para entender quais módulos do Protheus você usa, quais decisões quer tomar e onde está o maior ponto de dor hoje.</p></div></div>
-        <div class="step"><div class="step-num">02</div><div><h3>Mapeamento e conexão</h3><p>Identifico as tabelas relevantes do seu banco Protheus — SB2, SD2, SE1, SE2 e outras — e configuro a conexão direta com o Power BI via Gateway, sem exportações manuais.</p></div></div>
+        <div class="step"><div class="step-num">02</div><div><h3>Mapeamento e conexão</h3><p>Identifico as tabelas relevantes do seu banco Protheus — SB2, SD2, SE1, SE2 e outras — e configuro a conexão automatizada com o Power BI via Gateway, sem exportações manuais.</p></div></div>
         <div class="step"><div class="step-num">03</div><div><h3>Construção dos dashboards</h3><p>Painéis com os KPIs que fazem sentido para o seu negócio: estoque, giro, cobertura, ABC, ruptura, faturamento e margem — com filtros, drill-down e atualização automática.</p></div></div>
         <div class="step"><div class="step-num">04</div><div><h3>Entrega e capacitação</h3><p>Painéis publicados no Power BI Service com treinamento para sua equipe usar e interpretar os dados com autonomia. Suporte pós-entrega incluso.</p></div></div>
       </div>
